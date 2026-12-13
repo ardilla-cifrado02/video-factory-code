@@ -1,0 +1,41 @@
+# Manual: prueba el cerebro de respaldo (NVIDIA, OpenRouter u otro compatible con OpenAI) con un mensaje, SIN tocar la conversacion real
+# (no guarda nada ni manda nada a Telegram). Muestra la respuesta y los archivos que escribio.
+name: Prueba cerebro de respaldo
+on:
+  workflow_dispatch:
+    inputs:
+      texto:
+        description: "Mensaje de prueba (como si lo escribieras al bot)"
+        required: true
+permissions:
+  contents: read
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      CEREBRO_API_KEY: ${{ secrets.CEREBRO_API_KEY }}
+      CEREBRO_MODELO: ${{ vars.CEREBRO_MODELO }}
+      NICHOS_ARCHIVOS: nichos/canciones.md
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Preparar un mensaje y una conversacion nueva
+        env:
+          TEXTO: ${{ inputs.texto }}
+        run: |
+          mkdir -p _tmp
+          jq -n --arg t "$TEXTO" '{tipo:"texto", texto:$t, boton:null, voz:null}' > _tmp/entrada.json
+          jq '.fase = "inicio" | .video_actual = null' estado/conversacion.json > _tmp/c.json && mv _tmp/c.json estado/conversacion.json
+          node pipeline/letra.mjs "$TEXTO" || true
+      - name: Pensar con el respaldo
+        run: |
+          node pipeline/cerebro-openai.mjs "Llegó un mensaje del usuario en _tmp/entrada.json. Sigue CLAUDE.md al pie de la letra: lee estado/conversacion.json, responde escribiendo _tmp/respuesta.json y guarda el estado actualizado. Nichos activos (léelos completos antes de responder): nichos/canciones.md." || echo "::warning::el respaldo no termino bien"
+      - name: Resultado
+        run: |
+          echo "== respuesta.json"; cat _tmp/respuesta.json 2>/dev/null | head -c 4000; echo
+          echo "== archivos cambiados"; git status --short
+          G=$(git ls-files --others --exclude-standard videos | grep guion.json | head -1)
+          if [ -n "$G" ]; then echo "== $G"; jq -r '.escenas[] | "\(.n). \(.narracion // "[musical]") \(if .verso then "  ⏸️ " + (.verso|tostring) else "" end)"' "$G"; jq -c '{cancion, voz, pronunciacion}' "$G"; fi

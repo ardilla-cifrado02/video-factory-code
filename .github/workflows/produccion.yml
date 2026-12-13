@@ -1,0 +1,100 @@
+# Produce un video completo: voz -> Whisper -> recursos -> Remotion -> MP4 a tu Telegram.
+# Lo lanza el flujo de Telegram cuando apruebas un guion, o a mano desde la pestaña Actions.
+name: Producir video
+
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: Carpeta del video (por ejemplo videos/2026-12-11-mi-video)
+        required: true
+
+concurrency:
+  group: produccion
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  producir:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      GEMINI_API_KEY_VOZ: ${{ secrets.GEMINI_API_KEY_VOZ }}
+      GEMINI_TTS_MODELO: ${{ vars.GEMINI_TTS_MODELO }}
+      VOZ_EDGE_HOMBRE: ${{ vars.VOZ_EDGE_HOMBRE }}
+      VOZ_EDGE_MUJER: ${{ vars.VOZ_EDGE_MUJER }}
+      VOZ_GEMINI_HOMBRE: ${{ vars.VOZ_GEMINI_HOMBRE }}
+      VOZ_GEMINI_MUJER: ${{ vars.VOZ_GEMINI_MUJER }}
+      VOZ_ACENTO: ${{ vars.VOZ_ACENTO }}
+      VOZ_PERFIL: ${{ vars.VOZ_PERFIL }}
+      WHISPER_IDIOMA: ${{ vars.WHISPER_IDIOMA }}
+      VIDEO: ${{ inputs.video }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: |
+            remotion/package-lock.json
+            pipeline/package-lock.json
+
+      - name: Avisar que empezo
+        run: node pipeline/telegram.mjs texto "🎬 Empecé a producir el video (voces, escenas y render). Te lo envío aquí en unos minutos."
+
+      - uses: ./.github/actions/whisper
+
+      - name: Fuentes de emoji y dependencias
+        run: |
+          sudo apt-get install -y -qq --no-install-recommends fonts-noto-color-emoji > /dev/null
+          (cd pipeline && npm ci --silent)
+          (cd remotion && npm ci --silent)
+
+      - name: Voces, tiempos y recursos
+        run: node pipeline/producir.mjs "$VIDEO"
+
+      - name: Renderizar con Remotion
+        run: |
+          SLUG=$(jq -r '.slug // empty' "$VIDEO/guion.json"); SLUG=${SLUG:-$(basename "$VIDEO")}
+          echo "SLUG=$SLUG" >> "$GITHUB_ENV"
+          cd remotion
+          npx remotion render Video "out/$SLUG.mp4" --props="public/v/$SLUG/props.json" --codec=h264 --crf=18 --log=info 2>&1 | grep -vE "^\s*Rendered [0-9]+/" || exit 1
+          ls -la out
+
+      - name: Enviar a Telegram
+        run: |
+          TITULO=$(jq -r .titulo "$VIDEO/guion.json")
+          DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "remotion/out/$SLUG.mp4" | cut -d. -f1)
+          CAP=$(node pipeline/entrega.mjs "$VIDEO" "$SLUG" caption "$DUR")
+          node pipeline/telegram.mjs video "remotion/out/$SLUG.mp4" "$CAP"
+          PUB=$(node pipeline/entrega.mjs "$VIDEO" "$SLUG" publicacion)
+          if [ -n "$PUB" ]; then node pipeline/telegram.mjs texto "$PUB"; fi
+
+      - name: Guardar copia en Actions
+        continue-on-error: true # es solo un respaldo: el video ya llego por Telegram
+        uses: actions/upload-artifact@v6
+        with:
+          name: ${{ env.SLUG }}
+          path: remotion/out/*.mp4
+          retention-days: 7
+
+      - name: Actualizar memoria
+        run: |
+          git config user.name "fabrica-videos-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git pull -q --rebase
+          jq --arg v "$VIDEO" '.fase = "inicio" | .ultimo_video = $v | .historial += [{"rol":"bot","texto":("Entregué el video terminado de " + $v + ". Listo para un tema nuevo.")}] | .historial |= .[-30:]' \
+            estado/conversacion.json > _e.json && mv _e.json estado/conversacion.json
+          cp "remotion/public/v/$SLUG/props.json" "$VIDEO/plan.json"
+          git add estado "$VIDEO/plan.json"
+          git commit -q -m "[bot] video entregado: $SLUG" && git push -q || true
+          node pipeline/telegram.mjs texto "Cuando quieras, mándame otro tema (texto o nota de voz) y empezamos uno nuevo."
+
+      - name: Avisar si algo fallo
+        if: failure()
+        run: node pipeline/telegram.mjs texto "⚠️ Falló la producción del video. Ya quedó registrado el error; avísale a Claude en tu PC para revisarlo."

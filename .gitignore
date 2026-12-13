@@ -1,0 +1,7 @@
+node_modules/
+out/
+.env
+*.log
+_tmp/
+bot/.wrangler/
+remotion/public/v/

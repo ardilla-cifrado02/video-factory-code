@@ -1,0 +1,9 @@
+{
+  // Receptor del bot. Secretos (se cargan con `wrangler secret put`, nunca aqui):
+  // TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, WEBHOOK_SECRET, GITHUB_TOKEN
+  "name": "fabrica-videos-bot",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "vars": { "GITHUB_REPO": "TU_USUARIO/video-factory-code" },
+  "observability": { "enabled": true }
+}

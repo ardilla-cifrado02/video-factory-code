@@ -1,0 +1,46 @@
+# Manual: manda a Telegram la misma frase con varias voces de Gemini y la de Edge, para elegir de oido.
+name: Muestras de voces
+on:
+  workflow_dispatch:
+    inputs:
+      video:
+        description: "Carpeta del video (para su pronunciacion), o -"
+        default: "-"
+      texto:
+        description: "Frase de prueba"
+        required: true
+      voces:
+        description: "Voces de Gemini separadas por coma"
+        default: "Algieba,Charon,Achird,Sulafat"
+permissions:
+  contents: read
+jobs:
+  muestras:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      GEMINI_API_KEY_VOZ: ${{ secrets.GEMINI_API_KEY_VOZ }}
+      GEMINI_TTS_MODELO: ${{ vars.GEMINI_TTS_MODELO }}
+      VOZ_EDGE_HOMBRE: ${{ vars.VOZ_EDGE_HOMBRE }}
+      VOZ_EDGE_MUJER: ${{ vars.VOZ_EDGE_MUJER }}
+      VOZ_GEMINI_HOMBRE: ${{ vars.VOZ_GEMINI_HOMBRE }}
+      VOZ_GEMINI_MUJER: ${{ vars.VOZ_GEMINI_MUJER }}
+      VOZ_ACENTO: ${{ vars.VOZ_ACENTO }}
+      VOZ_PERFIL: ${{ vars.VOZ_PERFIL }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Generar y enviar
+        env:
+          VIDEO: ${{ inputs.video }}
+          TEXTO: ${{ inputs.texto }}
+          VOCES: ${{ inputs.voces }}
+        run: |
+          cd pipeline && npm ci --silent && cd ..
+          command -v ffmpeg > /dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg > /dev/null)
+          node pipeline/telegram.mjs texto "🎧 Comparación de voces con la misma frase. Dime cuál te suena mejor."
+          node pipeline/muestras-voces.mjs "$VIDEO" "$TEXTO" "$VOCES"

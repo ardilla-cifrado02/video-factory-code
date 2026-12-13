@@ -1,0 +1,24 @@
+# Prueba manual: lee los datos de un enlace de cancion desde GitHub (no escribe a Telegram).
+name: Prueba lector de enlaces
+on:
+  workflow_dispatch:
+    inputs:
+      enlace:
+        description: Enlace de YouTube, YouTube Music o Spotify
+        required: true
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Leer enlace
+        env:
+          ENLACE: ${{ inputs.enlace }}
+        run: |
+          pipx install yt-dlp > /dev/null 2>&1 || pip install -q --break-system-packages yt-dlp > /dev/null 2>&1 || true
+          mkdir -p _tmp && jq -n --arg t "$ENLACE" '{texto: $t}' > _tmp/entrada.json
+          node pipeline/enlace.mjs _tmp/entrada.json _tmp/enlace.json
+          jq '{fuente, titulo, artista, canal, anio, duracion, descripcion: (.descripcion // "" | length)}' _tmp/enlace.json

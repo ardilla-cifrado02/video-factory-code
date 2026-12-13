@@ -1,0 +1,181 @@
+{
+ "titulo": "El fin de semana que se quedó",
+ "slug": "romanticos-de-lunes",
+ "estilo": "ilustrado",
+ "nicho": "explicando canciones",
+ "cancion": { "titulo": "Románticos de Lunes", "artista": "Feid", "color": "#E8B04A" },
+ "subtitulos_estilo": "cursiva",
+ "plataformas": ["tiktok", "reels", "shorts"],
+ "formato": "1080x1920",
+ "duracion_objetivo_s": 62,
+ "voz": { "estilo": "cercano y cálido, con una sonrisa, como quien cuenta algo que le alegra el día", "genero": "masculino", "velocidad": "+3%" },
+ "publicacion": {
+  "descripcion": "Un plan de fin de semana que se volvió diez días. Así se siente Románticos de Lunes, de Feid 🌙",
+  "pregunta": "¿Quién te cambió los planes sin que te importara?",
+  "hashtags": ["explicandocanciones", "romanticosdelunes", "feid", "amor", "ferxxo"]
+ },
+ "pronunciacion": { "Feid": "Feyd" },
+ "escenas": [
+  {
+   "n": 1, "plantilla": "ilustrada",
+   "narracion": "¿Te ha pasado que un plan de un solo fin de semana se vuelve lo mejor que te pasó en meses?",
+   "ilustracion": {
+    "escenario": "calle", "hora": "noche", "camara": "acercar",
+    "texto": { "texto": "SOLO UN FIN DE SEMANA", "en": "semana" },
+    "personajes": [
+     { "vestuario": "urbano", "accion": "caminar", "x": 30, "hastaX": 42, "fila": "medio", "pasos": [ { "en": "meses", "accion": "quieto", "expresion": "enamorado" } ] },
+     { "vestuario": "vestido", "accion": "quieto", "x": 58, "fila": "medio", "lado": "izq", "expresion": "alegre" }
+    ]
+   }
+  },
+  {
+   "n": 2, "plantilla": "ilustrada",
+   "narracion": "De esa sorpresa nace Románticos de Lunes, de Feid, una canción que parece de fiesta, pero habla de quedarse.",
+   "ilustracion": {
+    "escenario": "fiesta", "hora": "noche", "camara": "fija", "emocion": "enamoramiento",
+    "metaforas": [ { "tipo": "corazon", "en": "quedarse" } ],
+    "personajes": [
+     { "vestuario": "urbano", "accion": "quieto", "x": 40, "fila": "medio", "expresion": "enamorado" },
+     { "vestuario": "vestido", "accion": "quieto", "x": 56, "fila": "medio", "lado": "izq", "expresion": "alegre" }
+    ]
+   }
+  },
+  {
+   "n": 3, "plantilla": "ilustrada",
+   "narracion": "No es una canción de excesos, es la confesión de alguien que de pronto prefiere una casa a la pista.",
+   "ilustracion": {
+    "escenario": "calle", "hora": "noche", "camara": "acercar",
+    "texto": { "texto": "PREFIERE UNA CASA", "en": "casa" },
+    "metaforas": [ { "tipo": "mente", "objetivo": "personaje:0", "en": "confesión", "contenido": "corazon" } ],
+    "personajes": [ { "vestuario": "urbano", "accion": "pensar", "x": 28, "fila": "medio", "expresion": "enamorado" } ]
+   }
+  },
+  {
+   "n": 4, "plantilla": "ilustrada",
+   "narracion": "Sus amigos insisten en que siga la noche, y él los escucha con la cabeza en otro lado, porque ya sabe dónde quiere estar.",
+   "ilustracion": {
+    "escenario": "fiesta", "hora": "noche", "camara": "acercar",
+    "foco": { "objetivo": "personaje:0", "en": "cabeza", "zoom": 1.35 },
+    "personajes": [
+     { "vestuario": "urbano", "accion": "quieto", "x": 30, "fila": "medio", "expresion": "aburrido", "enMano": "telefono", "pasos": [ { "en": "quiere", "expresion": "enamorado", "reaccion": "corazon" } ] },
+     { "vestuario": "casual", "accion": "celebrar", "x": 62, "fila": "medio", "lado": "izq", "dialogo": "¡Quédate!", "dialogoEn": "insisten" }
+    ],
+    "objetos": [ { "tipo": "reloj", "variante": "digital", "texto": "2:00", "x": 78, "fila": "medio" } ]
+   }
+  },
+  {
+   "n": 5, "plantilla": "ilustrada",
+   "narracion": "Dos días se volvieron diez, y entre una chaqueta prestada y un detalle que le regala, el reloj dejó de importarle.",
+   "ilustracion": {
+    "escenario": "cuarto", "hora": "atardecer", "camara": "fija", "emocion": "enamoramiento",
+    "texto": { "texto": "DIEZ DÍAS", "en": "diez" },
+    "metaforas": [ { "tipo": "contador", "valores": [2, 10], "en": "días", "fin": "diez" } ],
+    "personajes": [
+     { "vestuario": "urbano", "accion": "quieto", "x": 28, "fila": "medio", "expresion": "alegre" },
+     { "vestuario": "vestido", "accion": "quieto", "x": 44, "fila": "medio", "lado": "izq", "expresion": "alegre", "pasos": [ { "en": "chaqueta", "enMano": null } ] }
+    ],
+    "objetos": [ { "tipo": "reloj", "variante": "digital", "texto": "2:00", "x": 78, "fila": "medio", "pasos": [ { "en": "reloj", "texto": "8:00" } ] } ]
+   }
+  },
+  {
+   "n": 6, "plantilla": "ilustrada",
+   "narracion": "Hasta se imagina dejando las giras para volver a una puerta donde alguien lo espere, aunque su fama diga lo contrario.",
+   "ilustracion": {
+    "escenario": "calle", "hora": "atardecer", "camara": "alejar", "emocion": "enamoramiento",
+    "texto": { "texto": "VOLVER A CASA", "en": "volver" },
+    "metaforas": [ { "tipo": "nube", "objetivo": "personaje:0", "en": "fama" } ],
+    "personajes": [ { "vestuario": "urbano", "accion": "caminar", "x": 20, "hastaX": 55, "fila": "medio", "expresion": "alegre", "pasos": [ { "en": "puerta", "accion": "quieto" } ] } ],
+    "objetos": [ { "tipo": "reloj", "variante": "digital", "texto": "8:00", "x": 78, "fila": "medio" } ]
+   }
+  },
+  {
+   "n": 7, "plantilla": "ilustrada",
+   "narracion": "Y ahí se nota que el lunes ya no le da miedo, y eso se siente cuando canta",
+   "verso": { "segundos": 3, "donde": "la parte donde dice que quiere verla ya, sin esperar más", "minuto": "" },
+   "ilustracion": {
+    "escenario": "cuarto", "hora": "noche", "camara": "acercar", "emocion": "enamoramiento",
+    "foco": { "objetivo": "celular", "en": "lunes", "zoom": 1.35 },
+    "celular": { "tipo": "chat", "nombre": "Ella 🌹", "en": "lunes", "mensajes": [ { "de": "yo", "texto": "¿Te veo ahora?", "en": "ahora" } ], "visto": true, "vistoEn": "canta" },
+    "personajes": [ { "vestuario": "urbano", "accion": "quieto", "x": 25, "fila": "medio", "expresion": "enamorado", "enMano": "telefono" } ],
+    "objetos": [ { "tipo": "reloj", "variante": "digital", "texto": "8:00", "x": 78, "fila": "medio" } ]
+   }
+  },
+  {
+   "n": 8, "plantilla": "ilustrada",
+   "narracion": "Por eso no suena a conquista, suena a alguien cansado de huir que por fin encontró dónde bajar el ritmo.",
+   "ilustracion": {
+    "escenario": "azotea", "hora": "atardecer", "camara": "acercar", "emocion": "enamoramiento", "particulas": "corazones",
+    "texto": { "texto": "BAJAR EL RITMO", "en": "ritmo" },
+    "metaforas": [ { "tipo": "cadenas", "objetivo": "personaje:0", "en": "huir", "fin": "encontró" } ],
+    "personajes": [
+     { "vestuario": "urbano", "accion": "correr", "x": 38, "fila": "medio", "pasos": [ { "en": "encontró", "accion": "quieto", "expresion": "alegre" } ] },
+     { "vestuario": "vestido", "accion": "quieto", "x": 56, "fila": "medio", "lado": "izq", "expresion": "alegre" }
+    ]
+   }
+  },
+  {
+   "n": 9, "plantilla": "ilustrada",
+   "narracion": "Quizá tú también conoces ese momento en que alguien te cambia los planes y no te importa.",
+   "ilustracion": {
+    "escenario": "cuarto", "hora": "noche", "camara": "fija",
+    "texto": { "texto": "CAMBIÓ TUS PLANES", "en": "planes" },
+    "metaforas": [ { "tipo": "preguntas", "textos": ["¿Y la fiesta?", "¿Qué fiesta?"], "en": "momento" } ],
+    "personajes": [ { "vestuario": "casual", "accion": "quieto", "x": 25, "fila": "medio", "expresion": "alegre", "enMano": "telefono" } ]
+   }
+  },
+  {
+   "n": 10, "plantilla": "ilustrada",
+   "narracion": "Y lo bonito es que no hay promesas enormes, solo las ganas de verla otra vez mañana.",
+   "ilustracion": {
+    "escenario": "calle", "hora": "atardecer", "camara": "acercar", "emocion": "enamoramiento",
+    "texto": { "texto": "VERLA MAÑANA", "en": "mañana" },
+    "celular": { "tipo": "chat", "nombre": "Ella 🌹", "en": "promesas", "mensajes": [ { "de": "yo", "texto": "Nos vemos mañana.", "en": "ganas" } ], "visto": true, "vistoEn": "mañana" },
+    "metaforas": [ { "tipo": "corazon", "en": "ganas" } ],
+    "personajes": [ { "vestuario": "urbano", "accion": "quieto", "x": 25, "fila": "medio", "expresion": "enamorado", "enMano": "telefono" } ]
+   }
+  },
+  {
+   "n": 11, "plantilla": "ilustrada",
+   "narracion": "A veces el amor no llega un domingo bonito, llega un lunes cualquiera y te quita las ganas de irte.",
+   "ilustracion": {
+    "escenario": "cuarto", "hora": "atardecer", "camara": "acercar", "emocion": "enamoramiento",
+    "foco": { "objetivo": "personaje:0", "en": "quita", "zoom": 1.3 },
+    "personajes": [
+     { "vestuario": "urbano", "accion": "quieto", "x": 28, "fila": "medio", "expresion": "enamorado" },
+     { "vestuario": "vestido", "accion": "quieto", "x": 44, "fila": "medio", "lado": "izq", "expresion": "alegre" }
+    ],
+    "objetos": [ { "tipo": "reloj", "variante": "digital", "texto": "8:00", "x": 78, "fila": "medio" } ]
+   }
+  },
+  {
+   "n": 12, "plantilla": "ilustrada", "musical": true, "segundos": 2.7,
+   "ilustracion": {
+    "escenario": "cuarto", "hora": "atardecer", "emocion": "enamoramiento", "camara": "acercar",
+    "personajes": [
+     { "vestuario": "urbano", "accion": "sentado", "x": 28, "fila": "medio", "expresion": "enamorado" },
+     { "vestuario": "vestido", "accion": "sentado", "x": 44, "fila": "medio", "lado": "izq", "expresion": "alegre" }
+    ]
+   }
+  },
+  {
+   "n": 13, "plantilla": "ilustrada", "musical": true, "segundos": 2.7,
+   "ilustracion": {
+    "escenario": "azotea", "hora": "atardecer", "emocion": "enamoramiento", "camara": "fija",
+    "personajes": [
+     { "vestuario": "urbano", "accion": "quieto", "x": 42, "fila": "medio", "expresion": "alegre" },
+     { "vestuario": "vestido", "accion": "quieto", "x": 56, "fila": "medio", "lado": "izq", "expresion": "alegre" }
+    ]
+   }
+  },
+  {
+   "n": 14, "plantilla": "ilustrada", "musical": true, "segundos": 2.7,
+   "ilustracion": {
+    "escenario": "azotea", "hora": "noche", "emocion": "enamoramiento", "camara": "alejar", "particulas": "corazones",
+    "personajes": [
+     { "vestuario": "urbano", "accion": "quieto", "x": 42, "fila": "medio", "expresion": "enamorado" },
+     { "vestuario": "vestido", "accion": "quieto", "x": 56, "fila": "medio", "lado": "izq", "expresion": "enamorado" }
+    ]
+   }
+  }
+ ]
+}

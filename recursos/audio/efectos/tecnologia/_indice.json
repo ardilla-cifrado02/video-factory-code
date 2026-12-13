@@ -1,0 +1,520 @@
+[
+ {
+  "archivo": "agudo-baja.ogg",
+  "etiquetas": [
+   "agudo",
+   "baja",
+   "high",
+   "down",
+   "kenney"
+  ],
+  "original": "highDown.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "agudo-sube.ogg",
+  "etiquetas": [
+   "agudo",
+   "sube",
+   "high",
+   "up",
+   "kenney"
+  ],
+  "original": "highUp.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "laser-01.ogg",
+  "etiquetas": [
+   "laser",
+   "ciencia-ficcion",
+   "kenney"
+  ],
+  "original": "laser1.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "laser-02.ogg",
+  "etiquetas": [
+   "laser",
+   "ciencia-ficcion",
+   "kenney"
+  ],
+  "original": "laser2.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "laser-03.ogg",
+  "etiquetas": [
+   "laser",
+   "ciencia-ficcion",
+   "kenney"
+  ],
+  "original": "laser3.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "laser-04.ogg",
+  "etiquetas": [
+   "laser",
+   "ciencia-ficcion",
+   "kenney"
+  ],
+  "original": "laser4.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "laser-05.ogg",
+  "etiquetas": [
+   "laser",
+   "ciencia-ficcion",
+   "kenney"
+  ],
+  "original": "laser5.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "laser-06.ogg",
+  "etiquetas": [
+   "laser",
+   "ciencia-ficcion",
+   "kenney"
+  ],
+  "original": "laser6.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "laser-07.ogg",
+  "etiquetas": [
+   "laser",
+   "ciencia-ficcion",
+   "kenney"
+  ],
+  "original": "laser7.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "laser-08.ogg",
+  "etiquetas": [
+   "laser",
+   "ciencia-ficcion",
+   "kenney"
+  ],
+  "original": "laser8.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "laser-09.ogg",
+  "etiquetas": [
+   "laser",
+   "ciencia-ficcion",
+   "kenney"
+  ],
+  "original": "laser9.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "grave-baja.ogg",
+  "etiquetas": [
+   "grave",
+   "baja",
+   "low",
+   "down",
+   "kenney"
+  ],
+  "original": "lowDown.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "grave-aleatorio.ogg",
+  "etiquetas": [
+   "grave",
+   "aleatorio",
+   "low",
+   "random",
+   "kenney"
+  ],
+  "original": "lowRandom.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "grave-tres-tono.ogg",
+  "etiquetas": [
+   "grave",
+   "tres",
+   "tono",
+   "low",
+   "three",
+   "tone",
+   "kenney"
+  ],
+  "original": "lowThreeTone.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "animo-sonido-01.ogg",
+  "etiquetas": [
+   "animo",
+   "sonido",
+   "pep",
+   "sound",
+   "kenney"
+  ],
+  "original": "pepSound1.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "animo-sonido-02.ogg",
+  "etiquetas": [
+   "animo",
+   "sonido",
+   "pep",
+   "sound",
+   "kenney"
+  ],
+  "original": "pepSound2.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "animo-sonido-03.ogg",
+  "etiquetas": [
+   "animo",
+   "sonido",
+   "pep",
+   "sound",
+   "kenney"
+  ],
+  "original": "pepSound3.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "animo-sonido-04.ogg",
+  "etiquetas": [
+   "animo",
+   "sonido",
+   "pep",
+   "sound",
+   "kenney"
+  ],
+  "original": "pepSound4.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "animo-sonido-05.ogg",
+  "etiquetas": [
+   "animo",
+   "sonido",
+   "pep",
+   "sound",
+   "kenney"
+  ],
+  "original": "pepSound5.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "fase-salto-01.ogg",
+  "etiquetas": [
+   "fase",
+   "salto",
+   "phase",
+   "jump",
+   "kenney"
+  ],
+  "original": "phaseJump1.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "fase-salto-02.ogg",
+  "etiquetas": [
+   "fase",
+   "salto",
+   "phase",
+   "jump",
+   "kenney"
+  ],
+  "original": "phaseJump2.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "fase-salto-03.ogg",
+  "etiquetas": [
+   "fase",
+   "salto",
+   "phase",
+   "jump",
+   "kenney"
+  ],
+  "original": "phaseJump3.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "fase-salto-04.ogg",
+  "etiquetas": [
+   "fase",
+   "salto",
+   "phase",
+   "jump",
+   "kenney"
+  ],
+  "original": "phaseJump4.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "fase-salto-05.ogg",
+  "etiquetas": [
+   "fase",
+   "salto",
+   "phase",
+   "jump",
+   "kenney"
+  ],
+  "original": "phaseJump5.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "phaser-baja-01.ogg",
+  "etiquetas": [
+   "phaser",
+   "baja",
+   "down",
+   "kenney"
+  ],
+  "original": "phaserDown1.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "phaser-baja-02.ogg",
+  "etiquetas": [
+   "phaser",
+   "baja",
+   "down",
+   "kenney"
+  ],
+  "original": "phaserDown2.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "phaser-baja-03.ogg",
+  "etiquetas": [
+   "phaser",
+   "baja",
+   "down",
+   "kenney"
+  ],
+  "original": "phaserDown3.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "phaser-sube-01.ogg",
+  "etiquetas": [
+   "phaser",
+   "sube",
+   "up",
+   "kenney"
+  ],
+  "original": "phaserUp1.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "phaser-sube-02.ogg",
+  "etiquetas": [
+   "phaser",
+   "sube",
+   "up",
+   "kenney"
+  ],
+  "original": "phaserUp2.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "phaser-sube-03.ogg",
+  "etiquetas": [
+   "phaser",
+   "sube",
+   "up",
+   "kenney"
+  ],
+  "original": "phaserUp3.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "phaser-sube-04.ogg",
+  "etiquetas": [
+   "phaser",
+   "sube",
+   "up",
+   "kenney"
+  ],
+  "original": "phaserUp4.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "phaser-sube-05.ogg",
+  "etiquetas": [
+   "phaser",
+   "sube",
+   "up",
+   "kenney"
+  ],
+  "original": "phaserUp5.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "phaser-sube-06.ogg",
+  "etiquetas": [
+   "phaser",
+   "sube",
+   "up",
+   "kenney"
+  ],
+  "original": "phaserUp6.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "phaser-sube-07.ogg",
+  "etiquetas": [
+   "phaser",
+   "sube",
+   "up",
+   "kenney"
+  ],
+  "original": "phaserUp7.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "espacio-basura-01.ogg",
+  "etiquetas": [
+   "espacio",
+   "basura",
+   "space",
+   "trash",
+   "kenney"
+  ],
+  "original": "spaceTrash1.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "espacio-basura-02.ogg",
+  "etiquetas": [
+   "espacio",
+   "basura",
+   "space",
+   "trash",
+   "kenney"
+  ],
+  "original": "spaceTrash2.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "espacio-basura-03.ogg",
+  "etiquetas": [
+   "espacio",
+   "basura",
+   "space",
+   "trash",
+   "kenney"
+  ],
+  "original": "spaceTrash3.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "espacio-basura-04.ogg",
+  "etiquetas": [
+   "espacio",
+   "basura",
+   "space",
+   "trash",
+   "kenney"
+  ],
+  "original": "spaceTrash4.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "espacio-basura-05.ogg",
+  "etiquetas": [
+   "espacio",
+   "basura",
+   "space",
+   "trash",
+   "kenney"
+  ],
+  "original": "spaceTrash5.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "tono-01.ogg",
+  "etiquetas": [
+   "tono",
+   "tone",
+   "kenney"
+  ],
+  "original": "tone1.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "descarga-01.ogg",
+  "etiquetas": [
+   "descarga",
+   "zap",
+   "electrico",
+   "kenney"
+  ],
+  "original": "zap1.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "descarga-02.ogg",
+  "etiquetas": [
+   "descarga",
+   "zap",
+   "electrico",
+   "kenney"
+  ],
+  "original": "zap2.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "glitch-001.ogg",
+  "etiquetas": [
+   "glitch",
+   "tecnologia",
+   "falla",
+   "kenney"
+  ],
+  "original": "glitch_001.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "glitch-002.ogg",
+  "etiquetas": [
+   "glitch",
+   "tecnologia",
+   "falla",
+   "kenney"
+  ],
+  "original": "glitch_002.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "glitch-003.ogg",
+  "etiquetas": [
+   "glitch",
+   "tecnologia",
+   "falla",
+   "kenney"
+  ],
+  "original": "glitch_003.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "glitch-004.ogg",
+  "etiquetas": [
+   "glitch",
+   "tecnologia",
+   "falla",
+   "kenney"
+  ],
+  "original": "glitch_004.ogg",
+  "paquete": "kenney_interface-sounds"
+ }
+]

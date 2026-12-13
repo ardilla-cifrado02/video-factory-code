@@ -1,0 +1,239 @@
+# Lo despierta el receptor de Cloudflare cada vez que escribes al bot o pulsas un boton.
+# El cerebro (Claude Code con tu suscripcion, o un modelo de respaldo) lee la memoria, decide la respuesta y GitHub la envia.
+# Secretos: CLAUDE_CODE_OAUTH_TOKEN (Claude) y CEREBRO_API_KEY (respaldo, opcional: Google Gemini, NVIDIA u OpenRouter).
+# Variables del repositorio (opcionales): NICHOS = nichos activos separados por comas (por defecto "canciones"; "ninguno" = solo flujo general),
+#   CEREBRO = claude (por defecto) | respaldo (salta Claude), GEMINI_MODELO / CEREBRO_MODELO, y las de voz (ver docs/CONFIGURACION.md).
+name: Mensaje de Telegram
+
+on:
+  repository_dispatch:
+    types: [telegram]
+
+concurrency:
+  group: telegram
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  actions: write
+
+jobs:
+  responder:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      HAY_GEMINI: ${{ secrets.CEREBRO_API_KEY != '' }}
+      GEMINI_API_KEY_VOZ: ${{ secrets.GEMINI_API_KEY_VOZ }}
+      GEMINI_TTS_MODELO: ${{ vars.GEMINI_TTS_MODELO }}
+      VOZ_EDGE_HOMBRE: ${{ vars.VOZ_EDGE_HOMBRE }}
+      VOZ_EDGE_MUJER: ${{ vars.VOZ_EDGE_MUJER }}
+      VOZ_GEMINI_HOMBRE: ${{ vars.VOZ_GEMINI_HOMBRE }}
+      VOZ_GEMINI_MUJER: ${{ vars.VOZ_GEMINI_MUJER }}
+      VOZ_ACENTO: ${{ vars.VOZ_ACENTO }}
+      VOZ_PERFIL: ${{ vars.VOZ_PERFIL }}
+      WHISPER_IDIOMA: ${{ vars.WHISPER_IDIOMA }}
+      NICHOS: ${{ vars.NICHOS || 'canciones' }}
+      INSTRUCCION: >-
+        Llegó un mensaje del usuario en _tmp/entrada.json. Sigue CLAUDE.md al pie de la letra: lee estado/conversacion.json,
+        responde escribiendo _tmp/respuesta.json y guarda el estado actualizado.
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+
+      - name: Avisar que estoy escribiendo
+        run: node pipeline/telegram.mjs escribiendo
+
+      - name: Guardar el mensaje
+        id: msg
+        env:
+          DATOS: ${{ toJson(github.event.client_payload) }}
+        run: |
+          mkdir -p _tmp
+          printf '%s' "$DATOS" > _tmp/entrada.json
+          echo "tipo=$(jq -r .tipo _tmp/entrada.json)" >> "$GITHUB_OUTPUT"
+          cat _tmp/entrada.json
+
+      - name: Nichos activos
+        id: nichos
+        run: |
+          L=""
+          for n in $(echo "$NICHOS" | tr ',' ' '); do
+            [ "$n" = "ninguno" ] && continue
+            if [ -f "nichos/$n.md" ]; then L="$L nichos/$n.md"; else echo "::warning::No existe nichos/$n.md"; fi
+          done
+          L="${L# }"
+          echo "archivos=$L" >> "$GITHUB_OUTPUT"
+          case " $L " in *" nichos/canciones.md "*) echo "canciones=true" >> "$GITHUB_OUTPUT";; *) echo "canciones=false" >> "$GITHUB_OUTPUT";; esac
+          echo "INSTRUCCION=$INSTRUCCION Nichos activos (léelos completos antes de responder): ${L:-ninguno, usa solo el flujo general}." >> "$GITHUB_ENV"
+          echo "nichos: ${L:-ninguno}"
+
+      - name: Preparar Whisper
+        if: steps.msg.outputs.tipo == 'voz'
+        uses: ./.github/actions/whisper
+
+      - name: Transcribir la nota de voz
+        if: steps.msg.outputs.tipo == 'voz'
+        run: |
+          node pipeline/telegram.mjs voz "$(jq -r .voz.file_id _tmp/entrada.json)" _tmp/nota.ogg
+          python pipeline/transcribir.py _tmp/nota.ogg _tmp/nota.json
+          jq --slurpfile t _tmp/nota.json '.texto = $t[0].texto' _tmp/entrada.json > _tmp/e.json && mv _tmp/e.json _tmp/entrada.json
+          node pipeline/telegram.mjs texto "🎙️ Entendí: $(jq -r .texto _tmp/entrada.json)"
+
+      - name: Leer el enlace de la cancion (si mandaste uno)
+        if: steps.nichos.outputs.canciones == 'true'
+        run: |
+          if jq -r '.texto // ""' _tmp/entrada.json | grep -qiE 'https?://[^ ]*(youtube\.com|youtu\.be|open\.spotify\.com)'; then
+            pipx install yt-dlp > /dev/null 2>&1 || pip install -q --break-system-packages yt-dlp > /dev/null 2>&1 || true
+            RES=$(node pipeline/enlace.mjs _tmp/entrada.json _tmp/enlace.json)
+            echo "$RES"
+            [ -n "$RES" ] && node pipeline/telegram.mjs texto "$RES"
+          fi
+          true
+
+      - name: Buscar la letra (para entender la cancion y ubicar versos)
+        if: steps.msg.outputs.tipo != 'boton' && steps.nichos.outputs.canciones == 'true'
+        run: |
+          TXT=$(jq -r '.texto // ""' _tmp/entrada.json)
+          [ -n "$TXT" ] && node pipeline/letra.mjs "$TXT" || true
+
+      - name: Tipo de cerebro de respaldo (segun la clave)
+        id: respaldo
+        env:
+          CLAVE: ${{ secrets.CEREBRO_API_KEY }}
+        run: |
+          case "$CLAVE" in nvapi-*) T=nvidia;; sk-or-*) T=openrouter;; "") T=ninguno;; *) T=google;; esac
+          echo "tipo=$T" >> "$GITHUB_OUTPUT"; echo "respaldo: $T"
+
+      - name: Pensar con Claude
+        id: claude
+        if: vars.CEREBRO != 'gemini' && vars.CEREBRO != 'respaldo'
+        continue-on-error: true
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          npm install -g @anthropic-ai/claude-code > /dev/null 2>&1 && claude --version
+          ( while true; do node pipeline/telegram.mjs escribiendo > /dev/null 2>&1 || true; sleep 5; done ) &
+          LATIDO=$!
+          claude -p "$INSTRUCCION" \
+            --allowedTools "Read,Write,Edit,Glob,Grep,WebSearch,WebFetch" --disallowedTools "Bash" --permission-mode acceptEdits --max-turns 70 \
+            > _tmp/claude.log 2>&1 || true
+          kill $LATIDO 2>/dev/null || true
+          tail -30 _tmp/claude.log
+          test -s _tmp/respuesta.json && jq -e '.mensajes | length > 0' _tmp/respuesta.json > /dev/null
+
+      - name: Pensar con Gemini (respaldo)
+        id: gemini
+        if: (vars.CEREBRO == 'gemini' || vars.CEREBRO == 'respaldo' || steps.claude.outcome == 'failure') && steps.respaldo.outputs.tipo == 'google'
+        env:
+          GEMINI_API_KEY: ${{ secrets.CEREBRO_API_KEY }}
+          GEMINI_MODELO: ${{ vars.GEMINI_MODELO }}
+          PRIMERO_CLAUDE: ${{ steps.claude.outcome == 'failure' }}
+        run: |
+          # deshace lo que Claude haya dejado a medias
+          git checkout -- estado videos 2>/dev/null || true
+          git clean -fdq videos || true
+          rm -f _tmp/respuesta.json
+          npm install -g @google/gemini-cli@0.73.0 > /dev/null 2>&1 && gemini --version
+          # puede leer y escribir archivos y buscar en internet, pero sin terminal, igual que Claude
+          mkdir -p ~/.gemini
+          echo '{"security":{"auth":{"selectedType":"gemini-api-key"}},"context":{"fileName":["CLAUDE.md"]},"tools":{"exclude":["run_shell_command"]}}' > ~/.gemini/settings.json
+          ( while true; do node pipeline/telegram.mjs escribiendo > /dev/null 2>&1 || true; sleep 5; done ) &
+          LATIDO=$!
+          gemini -p "$INSTRUCCION No uses Bash ni git." --approval-mode auto_edit ${GEMINI_MODELO:+-m "$GEMINI_MODELO"} > _tmp/gemini.log 2>&1 || true
+          kill $LATIDO 2>/dev/null || true
+          tail -30 _tmp/gemini.log
+          test -s _tmp/respuesta.json && jq -e '.mensajes | length > 0' _tmp/respuesta.json > /dev/null
+          if [ "$PRIMERO_CLAUDE" = "true" ]; then node pipeline/telegram.mjs texto "🔁 Claude no respondió (quizá llegó a su límite de uso). Esta respuesta la escribió Gemini."; fi
+
+      - name: Pensar con Nemotron u otro modelo (respaldo)
+        id: openai
+        if: (vars.CEREBRO == 'respaldo' || steps.claude.outcome == 'failure') && (steps.respaldo.outputs.tipo == 'nvidia' || steps.respaldo.outputs.tipo == 'openrouter')
+        env:
+          CEREBRO_API_KEY: ${{ secrets.CEREBRO_API_KEY }}
+          CEREBRO_MODELO: ${{ vars.CEREBRO_MODELO }}
+          NICHOS_ARCHIVOS: ${{ steps.nichos.outputs.archivos }}
+          PRIMERO_CLAUDE: ${{ steps.claude.outcome == 'failure' }}
+        run: |
+          git checkout -- estado videos 2>/dev/null || true
+          git clean -fdq videos || true
+          rm -f _tmp/respuesta.json
+          ( while true; do node pipeline/telegram.mjs escribiendo > /dev/null 2>&1 || true; sleep 5; done ) &
+          LATIDO=$!
+          node pipeline/cerebro-openai.mjs "$INSTRUCCION" > _tmp/respaldo.log 2>&1 || true
+          kill $LATIDO 2>/dev/null || true
+          tail -60 _tmp/respaldo.log
+          test -s _tmp/respuesta.json && jq -e '.mensajes | length > 0' _tmp/respuesta.json > /dev/null
+          if [ "$PRIMERO_CLAUDE" = "true" ]; then node pipeline/telegram.mjs texto "🔁 Claude no respondió (quizá llegó a su límite de uso). Esta respuesta la escribió el modelo de respaldo."; fi
+
+      - name: Comprobar que hubo respuesta
+        run: test -s _tmp/respuesta.json && jq -e '.mensajes | length > 0' _tmp/respuesta.json > /dev/null
+
+      - name: Revisar que el guion no copie la letra
+        if: steps.nichos.outputs.canciones == 'true'
+        continue-on-error: true
+        run: |
+          V=$(jq -r '.video_actual // empty' estado/conversacion.json)
+          if [ -n "$V" ] && [ -f "$V/guion.json" ] && [ -f _tmp/letra.json ]; then
+            if ! R=$(node pipeline/herramientas/copia-letra.mjs "$V/guion.json" _tmp/letra.json); then
+              echo "::warning::El guion copia la letra: $R"
+              node pipeline/telegram.mjs texto "⚠️ Ojo: estas frases del guion citan la letra y no deberían ir así: $R  Escríbeme \"reescribe sin citar la letra\" y lo corrijo."
+            fi
+          fi
+
+      - name: Proteger el codigo (el cerebro solo puede tocar estado/ y videos/)
+        run: |
+          MOD=$(git diff --name-only | grep -v -E '^(estado|videos)/' || true)
+          NUEVOS=$(git ls-files --others --exclude-standard | grep -v -E '^(estado|videos)/' || true)
+          if [ -n "$MOD$NUEVOS" ]; then
+            echo "::warning::El cerebro intentó cambiar archivos fuera de estado/ y videos/, se descartan: $MOD $NUEVOS"
+            [ -n "$MOD" ] && echo "$MOD" | xargs git checkout --
+            [ -n "$NUEVOS" ] && echo "$NUEVOS" | xargs rm -f
+          fi
+          true
+
+      - name: Enviar respuesta
+        run: node pipeline/telegram.mjs enviar _tmp/respuesta.json
+
+      - name: Enviar muestra de voz (si el cerebro la pidió)
+        continue-on-error: true
+        run: |
+          TEXTO=$(jq -r '.muestra_voz.texto // empty' _tmp/respuesta.json)
+          if [ -n "$TEXTO" ]; then
+            VIDEO=$(jq -r '.muestra_voz.video // empty' _tmp/respuesta.json)
+            [ -z "$VIDEO" ] && VIDEO=$(jq -r '.video_actual // "-"' estado/conversacion.json)
+            (cd pipeline && npm ci --silent > /dev/null 2>&1)
+            command -v ffmpeg > /dev/null || (sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg > /dev/null)
+            node pipeline/muestra.mjs "$VIDEO" "$TEXTO" _tmp/muestra.mp3
+            node pipeline/telegram.mjs audio _tmp/muestra.mp3 "🔊 Así sonará: $TEXTO"
+          fi
+
+      - name: Guardar memoria y guion
+        run: |
+          git config user.name "fabrica-videos-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add estado videos
+          if ! git diff --cached --quiet; then
+            git commit -q -m "[bot] $(jq -r .tipo _tmp/entrada.json): $(jq -r .fase estado/conversacion.json)"
+            OK=0
+            for i in 1 2 3; do git pull -q --rebase --autostash && git push -q && { OK=1; break; }; sleep $((i * 3)); done
+            [ "$OK" = 1 ]
+          fi
+
+      - name: Lanzar la produccion si se aprobo el guion
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$(jq -r '.accion // empty' _tmp/respuesta.json)" = "producir" ]; then
+            VIDEO=$(jq -r .video_actual estado/conversacion.json)
+            test -f "$VIDEO/guion.json"
+            gh workflow run produccion.yml -f video="$VIDEO"
+          fi
+
+      - name: Avisar si algo fallo
+        if: failure()
+        run: node pipeline/telegram.mjs texto "⚠️ Algo falló procesando tu mensaje. Reintenta en un momento o escribe /nuevo."

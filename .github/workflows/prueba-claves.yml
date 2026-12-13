@@ -1,0 +1,55 @@
+# Prueba manual: identifica el tipo de cada clave (sin mostrarla) y verifica si hay credito/cuota.
+name: Prueba de claves (cerebro y voz)
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  probar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      CLAVE_CEREBRO: ${{ secrets.CEREBRO_API_KEY }}
+      CLAVE_VOZ: ${{ secrets.GEMINI_API_KEY_VOZ }}
+    steps:
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Probar
+        run: |
+          cat > p.mjs <<'JS'
+          const tipo = (k) => !k ? "vacia" : k.startsWith("nvapi-") ? "nvidia" : k.startsWith("AIza") ? "google" : k.startsWith("sk-or-") ? "openrouter" : k.startsWith("sk-") ? "openai-compatible" : "desconocida";
+          const corto = (s) => String(s).replace(/(nvapi-|AIza)[\w-]+/g, "***").slice(0, 400);
+          async function nvidia(k) {
+            const r = await fetch("https://integrate.api.nvidia.com/v1/models", { headers: { Authorization: `Bearer ${k}` } });
+            const j = await r.json().catch(() => ({}));
+            const ids = (j.data ?? []).map((m) => m.id).filter((id) => /nemotron/i.test(id));
+            console.log("  modelos nemotron:", ids.join(", ") || `(ninguno, HTTP ${r.status})`);
+            for (const modelo of ids.filter((id) => /super|ultra|nano/i.test(id)).slice(0, 4)) {
+              const t = Date.now();
+              const c = await fetch("https://integrate.api.nvidia.com/v1/chat/completions", { method: "POST", headers: { Authorization: `Bearer ${k}`, "Content-Type": "application/json" },
+                body: JSON.stringify({ model: modelo, max_tokens: 60, messages: [{ role: "user", content: "Responde solo: hola desde nemotron" }] }) });
+              const cj = await c.json().catch(() => ({}));
+              console.log(`  ${modelo}: HTTP ${c.status} en ${Date.now() - t} ms ->`, corto(cj.choices?.[0]?.message?.content ?? JSON.stringify(cj.error ?? cj.detail ?? cj)));
+            }
+          }
+          async function google(k, que) {
+            const r = await fetch(`https://generativelanguage.googleapis.com/v1beta/models?pageSize=200&key=${k}`);
+            const j = await r.json().catch(() => ({}));
+            const mods = (j.models ?? []).map((m) => m.name.replace("models/", ""));
+            console.log(`  HTTP ${r.status}; modelos tts:`, mods.filter((m) => /tts/i.test(m)).join(", ") || "(ninguno)", "| flash:", mods.filter((m) => /flash/i.test(m) && !/tts|image|live|audio/i.test(m)).slice(0, 6).join(", "));
+            if (que === "voz") for (const m of mods.filter((m) => /tts/i.test(m)).slice(0, 3)) {
+              const c = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${m}:generateContent?key=${k}`, { method: "POST", headers: { "Content-Type": "application/json" },
+                body: JSON.stringify({ contents: [{ parts: [{ text: "Di con tono íntimo y nostálgico: hola, esto es una prueba de voz." }] }],
+                  generationConfig: { responseModalities: ["AUDIO"], speechConfig: { voiceConfig: { prebuiltVoiceConfig: { voiceName: "Charon" } } } } }) });
+              const cj = await c.json().catch(() => ({}));
+              const audio = cj.candidates?.[0]?.content?.parts?.[0]?.inlineData;
+              console.log(`  ${m}: HTTP ${c.status} ->`, audio ? `audio OK (${audio.mimeType}, ${Math.round(audio.data.length * 0.75 / 1024)} KB)` : corto(JSON.stringify(cj.error ?? cj)));
+            }
+          }
+          for (const [nombre, k, que] of [["CEREBRO_API_KEY", process.env.CLAVE_CEREBRO, "cerebro"], ["GEMINI_API_KEY_VOZ", process.env.CLAVE_VOZ, "voz"]]) {
+            const t = tipo(k), kk = String(k ?? "").trim().replace(/^["']|["']$/g, "");
+            console.log(`\n== ${nombre}: clave de tipo ${t}; largo ${String(k ?? "").length}; espacios/saltos: ${/\s/.test(String(k ?? ""))}; comillas: ${/["']/.test(String(k ?? ""))}; solo letras/numeros/-_.: ${/^[\w.-]+$/.test(kk)}`);
+            try { if (t === "nvidia") await nvidia(kk); else await google(kk, que); } catch (e) { console.log("  error:", corto(e.message)); }
+          }
+          JS
+          node p.mjs

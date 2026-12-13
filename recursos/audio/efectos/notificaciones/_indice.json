@@ -1,0 +1,487 @@
+[
+ {
+  "archivo": "potencia-sube-01.ogg",
+  "etiquetas": [
+   "potencia",
+   "sube",
+   "power",
+   "up",
+   "logro",
+   "subir-nivel",
+   "exito",
+   "kenney"
+  ],
+  "original": "powerUp1.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "potencia-sube-10.ogg",
+  "etiquetas": [
+   "potencia",
+   "sube",
+   "power",
+   "up",
+   "logro",
+   "subir-nivel",
+   "exito",
+   "kenney"
+  ],
+  "original": "powerUp10.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "potencia-sube-11.ogg",
+  "etiquetas": [
+   "potencia",
+   "sube",
+   "power",
+   "up",
+   "logro",
+   "subir-nivel",
+   "exito",
+   "kenney"
+  ],
+  "original": "powerUp11.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "potencia-sube-12.ogg",
+  "etiquetas": [
+   "potencia",
+   "sube",
+   "power",
+   "up",
+   "logro",
+   "subir-nivel",
+   "exito",
+   "kenney"
+  ],
+  "original": "powerUp12.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "potencia-sube-02.ogg",
+  "etiquetas": [
+   "potencia",
+   "sube",
+   "power",
+   "up",
+   "logro",
+   "subir-nivel",
+   "exito",
+   "kenney"
+  ],
+  "original": "powerUp2.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "potencia-sube-03.ogg",
+  "etiquetas": [
+   "potencia",
+   "sube",
+   "power",
+   "up",
+   "logro",
+   "subir-nivel",
+   "exito",
+   "kenney"
+  ],
+  "original": "powerUp3.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "potencia-sube-04.ogg",
+  "etiquetas": [
+   "potencia",
+   "sube",
+   "power",
+   "up",
+   "logro",
+   "subir-nivel",
+   "exito",
+   "kenney"
+  ],
+  "original": "powerUp4.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "potencia-sube-05.ogg",
+  "etiquetas": [
+   "potencia",
+   "sube",
+   "power",
+   "up",
+   "logro",
+   "subir-nivel",
+   "exito",
+   "kenney"
+  ],
+  "original": "powerUp5.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "potencia-sube-06.ogg",
+  "etiquetas": [
+   "potencia",
+   "sube",
+   "power",
+   "up",
+   "logro",
+   "subir-nivel",
+   "exito",
+   "kenney"
+  ],
+  "original": "powerUp6.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "potencia-sube-07.ogg",
+  "etiquetas": [
+   "potencia",
+   "sube",
+   "power",
+   "up",
+   "logro",
+   "subir-nivel",
+   "exito",
+   "kenney"
+  ],
+  "original": "powerUp7.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "potencia-sube-08.ogg",
+  "etiquetas": [
+   "potencia",
+   "sube",
+   "power",
+   "up",
+   "logro",
+   "subir-nivel",
+   "exito",
+   "kenney"
+  ],
+  "original": "powerUp8.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "potencia-sube-09.ogg",
+  "etiquetas": [
+   "potencia",
+   "sube",
+   "power",
+   "up",
+   "logro",
+   "subir-nivel",
+   "exito",
+   "kenney"
+  ],
+  "original": "powerUp9.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "tres-tono-01.ogg",
+  "etiquetas": [
+   "tres",
+   "tono",
+   "three",
+   "tone",
+   "kenney"
+  ],
+  "original": "threeTone1.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "tres-tono-02.ogg",
+  "etiquetas": [
+   "tres",
+   "tono",
+   "three",
+   "tone",
+   "kenney"
+  ],
+  "original": "threeTone2.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "dos-tono-01.ogg",
+  "etiquetas": [
+   "dos",
+   "tono",
+   "two",
+   "tone",
+   "kenney"
+  ],
+  "original": "twoTone1.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "dos-tono-02.ogg",
+  "etiquetas": [
+   "dos",
+   "tono",
+   "two",
+   "tone",
+   "kenney"
+  ],
+  "original": "twoTone2.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "descarga-tres-tono-baja.ogg",
+  "etiquetas": [
+   "descarga",
+   "tres",
+   "tono",
+   "baja",
+   "zap",
+   "three",
+   "tone",
+   "down",
+   "electrico",
+   "kenney"
+  ],
+  "original": "zapThreeToneDown.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "descarga-tres-tono-sube.ogg",
+  "etiquetas": [
+   "descarga",
+   "tres",
+   "tono",
+   "sube",
+   "zap",
+   "three",
+   "tone",
+   "up",
+   "electrico",
+   "kenney"
+  ],
+  "original": "zapThreeToneUp.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "descarga-dos-tono.ogg",
+  "etiquetas": [
+   "descarga",
+   "dos",
+   "tono",
+   "zap",
+   "two",
+   "tone",
+   "electrico",
+   "kenney"
+  ],
+  "original": "zapTwoTone.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "descarga-dos-tono-02.ogg",
+  "etiquetas": [
+   "descarga",
+   "dos",
+   "tono",
+   "zap",
+   "two",
+   "tone",
+   "electrico",
+   "kenney"
+  ],
+  "original": "zapTwoTone2.ogg",
+  "paquete": "kenney_digital-audio"
+ },
+ {
+  "archivo": "bong-001.ogg",
+  "etiquetas": [
+   "bong",
+   "kenney"
+  ],
+  "original": "bong_001.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "confirmacion-001.ogg",
+  "etiquetas": [
+   "confirmacion",
+   "confirmation",
+   "exito",
+   "correcto",
+   "logro",
+   "kenney"
+  ],
+  "original": "confirmation_001.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "confirmacion-002.ogg",
+  "etiquetas": [
+   "confirmacion",
+   "confirmation",
+   "exito",
+   "correcto",
+   "logro",
+   "kenney"
+  ],
+  "original": "confirmation_002.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "confirmacion-003.ogg",
+  "etiquetas": [
+   "confirmacion",
+   "confirmation",
+   "exito",
+   "correcto",
+   "logro",
+   "kenney"
+  ],
+  "original": "confirmation_003.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "confirmacion-004.ogg",
+  "etiquetas": [
+   "confirmacion",
+   "confirmation",
+   "exito",
+   "correcto",
+   "logro",
+   "kenney"
+  ],
+  "original": "confirmation_004.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "error-001.ogg",
+  "etiquetas": [
+   "error",
+   "fallo",
+   "incorrecto",
+   "kenney"
+  ],
+  "original": "error_001.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "error-002.ogg",
+  "etiquetas": [
+   "error",
+   "fallo",
+   "incorrecto",
+   "kenney"
+  ],
+  "original": "error_002.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "error-003.ogg",
+  "etiquetas": [
+   "error",
+   "fallo",
+   "incorrecto",
+   "kenney"
+  ],
+  "original": "error_003.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "error-004.ogg",
+  "etiquetas": [
+   "error",
+   "fallo",
+   "incorrecto",
+   "kenney"
+  ],
+  "original": "error_004.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "error-005.ogg",
+  "etiquetas": [
+   "error",
+   "fallo",
+   "incorrecto",
+   "kenney"
+  ],
+  "original": "error_005.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "error-006.ogg",
+  "etiquetas": [
+   "error",
+   "fallo",
+   "incorrecto",
+   "kenney"
+  ],
+  "original": "error_006.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "error-007.ogg",
+  "etiquetas": [
+   "error",
+   "fallo",
+   "incorrecto",
+   "kenney"
+  ],
+  "original": "error_007.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "error-008.ogg",
+  "etiquetas": [
+   "error",
+   "fallo",
+   "incorrecto",
+   "kenney"
+  ],
+  "original": "error_008.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "pregunta-001.ogg",
+  "etiquetas": [
+   "pregunta",
+   "question",
+   "duda",
+   "kenney"
+  ],
+  "original": "question_001.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "pregunta-002.ogg",
+  "etiquetas": [
+   "pregunta",
+   "question",
+   "duda",
+   "kenney"
+  ],
+  "original": "question_002.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "pregunta-003.ogg",
+  "etiquetas": [
+   "pregunta",
+   "question",
+   "duda",
+   "kenney"
+  ],
+  "original": "question_003.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "pregunta-004.ogg",
+  "etiquetas": [
+   "pregunta",
+   "question",
+   "duda",
+   "kenney"
+  ],
+  "original": "question_004.ogg",
+  "paquete": "kenney_interface-sounds"
+ }
+]

@@ -1,0 +1,1217 @@
+[
+ {
+  "archivo": "atras-001.ogg",
+  "etiquetas": [
+   "atras",
+   "back",
+   "kenney"
+  ],
+  "original": "back_001.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "atras-002.ogg",
+  "etiquetas": [
+   "atras",
+   "back",
+   "kenney"
+  ],
+  "original": "back_002.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "atras-003.ogg",
+  "etiquetas": [
+   "atras",
+   "back",
+   "kenney"
+  ],
+  "original": "back_003.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "atras-004.ogg",
+  "etiquetas": [
+   "atras",
+   "back",
+   "kenney"
+  ],
+  "original": "back_004.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "clic-001.ogg",
+  "etiquetas": [
+   "clic",
+   "click",
+   "boton",
+   "toque",
+   "kenney"
+  ],
+  "original": "click_001.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "clic-002.ogg",
+  "etiquetas": [
+   "clic",
+   "click",
+   "boton",
+   "toque",
+   "kenney"
+  ],
+  "original": "click_002.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "clic-003.ogg",
+  "etiquetas": [
+   "clic",
+   "click",
+   "boton",
+   "toque",
+   "kenney"
+  ],
+  "original": "click_003.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "clic-004.ogg",
+  "etiquetas": [
+   "clic",
+   "click",
+   "boton",
+   "toque",
+   "kenney"
+  ],
+  "original": "click_004.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "clic-005.ogg",
+  "etiquetas": [
+   "clic",
+   "click",
+   "boton",
+   "toque",
+   "kenney"
+  ],
+  "original": "click_005.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "cerrar-001.ogg",
+  "etiquetas": [
+   "cerrar",
+   "close",
+   "kenney"
+  ],
+  "original": "close_001.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "cerrar-002.ogg",
+  "etiquetas": [
+   "cerrar",
+   "close",
+   "kenney"
+  ],
+  "original": "close_002.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "cerrar-003.ogg",
+  "etiquetas": [
+   "cerrar",
+   "close",
+   "kenney"
+  ],
+  "original": "close_003.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "cerrar-004.ogg",
+  "etiquetas": [
+   "cerrar",
+   "close",
+   "kenney"
+  ],
+  "original": "close_004.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "soltar-001.ogg",
+  "etiquetas": [
+   "soltar",
+   "drop",
+   "caida",
+   "aparicion",
+   "kenney"
+  ],
+  "original": "drop_001.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "soltar-002.ogg",
+  "etiquetas": [
+   "soltar",
+   "drop",
+   "caida",
+   "aparicion",
+   "kenney"
+  ],
+  "original": "drop_002.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "soltar-003.ogg",
+  "etiquetas": [
+   "soltar",
+   "drop",
+   "caida",
+   "aparicion",
+   "kenney"
+  ],
+  "original": "drop_003.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "soltar-004.ogg",
+  "etiquetas": [
+   "soltar",
+   "drop",
+   "caida",
+   "aparicion",
+   "kenney"
+  ],
+  "original": "drop_004.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "vidrio-001.ogg",
+  "etiquetas": [
+   "vidrio",
+   "glass",
+   "kenney"
+  ],
+  "original": "glass_001.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "vidrio-002.ogg",
+  "etiquetas": [
+   "vidrio",
+   "glass",
+   "kenney"
+  ],
+  "original": "glass_002.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "vidrio-003.ogg",
+  "etiquetas": [
+   "vidrio",
+   "glass",
+   "kenney"
+  ],
+  "original": "glass_003.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "vidrio-004.ogg",
+  "etiquetas": [
+   "vidrio",
+   "glass",
+   "kenney"
+  ],
+  "original": "glass_004.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "vidrio-005.ogg",
+  "etiquetas": [
+   "vidrio",
+   "glass",
+   "kenney"
+  ],
+  "original": "glass_005.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "vidrio-006.ogg",
+  "etiquetas": [
+   "vidrio",
+   "glass",
+   "kenney"
+  ],
+  "original": "glass_006.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "abrir-001.ogg",
+  "etiquetas": [
+   "abrir",
+   "open",
+   "kenney"
+  ],
+  "original": "open_001.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "abrir-002.ogg",
+  "etiquetas": [
+   "abrir",
+   "open",
+   "kenney"
+  ],
+  "original": "open_002.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "abrir-003.ogg",
+  "etiquetas": [
+   "abrir",
+   "open",
+   "kenney"
+  ],
+  "original": "open_003.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "abrir-004.ogg",
+  "etiquetas": [
+   "abrir",
+   "open",
+   "kenney"
+  ],
+  "original": "open_004.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "pulso-001.ogg",
+  "etiquetas": [
+   "pulso",
+   "pluck",
+   "kenney"
+  ],
+  "original": "pluck_001.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "pulso-002.ogg",
+  "etiquetas": [
+   "pulso",
+   "pluck",
+   "kenney"
+  ],
+  "original": "pluck_002.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "rasgado-001.ogg",
+  "etiquetas": [
+   "rasgado",
+   "scratch",
+   "kenney"
+  ],
+  "original": "scratch_001.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "rasgado-002.ogg",
+  "etiquetas": [
+   "rasgado",
+   "scratch",
+   "kenney"
+  ],
+  "original": "scratch_002.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "rasgado-003.ogg",
+  "etiquetas": [
+   "rasgado",
+   "scratch",
+   "kenney"
+  ],
+  "original": "scratch_003.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "rasgado-004.ogg",
+  "etiquetas": [
+   "rasgado",
+   "scratch",
+   "kenney"
+  ],
+  "original": "scratch_004.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "rasgado-005.ogg",
+  "etiquetas": [
+   "rasgado",
+   "scratch",
+   "kenney"
+  ],
+  "original": "scratch_005.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "desplazar-001.ogg",
+  "etiquetas": [
+   "desplazar",
+   "scroll",
+   "kenney"
+  ],
+  "original": "scroll_001.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "desplazar-002.ogg",
+  "etiquetas": [
+   "desplazar",
+   "scroll",
+   "kenney"
+  ],
+  "original": "scroll_002.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "desplazar-003.ogg",
+  "etiquetas": [
+   "desplazar",
+   "scroll",
+   "kenney"
+  ],
+  "original": "scroll_003.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "desplazar-004.ogg",
+  "etiquetas": [
+   "desplazar",
+   "scroll",
+   "kenney"
+  ],
+  "original": "scroll_004.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "desplazar-005.ogg",
+  "etiquetas": [
+   "desplazar",
+   "scroll",
+   "kenney"
+  ],
+  "original": "scroll_005.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "seleccion-001.ogg",
+  "etiquetas": [
+   "seleccion",
+   "select",
+   "boton",
+   "elegir",
+   "kenney"
+  ],
+  "original": "select_001.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "seleccion-002.ogg",
+  "etiquetas": [
+   "seleccion",
+   "select",
+   "boton",
+   "elegir",
+   "kenney"
+  ],
+  "original": "select_002.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "seleccion-003.ogg",
+  "etiquetas": [
+   "seleccion",
+   "select",
+   "boton",
+   "elegir",
+   "kenney"
+  ],
+  "original": "select_003.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "seleccion-004.ogg",
+  "etiquetas": [
+   "seleccion",
+   "select",
+   "boton",
+   "elegir",
+   "kenney"
+  ],
+  "original": "select_004.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "seleccion-005.ogg",
+  "etiquetas": [
+   "seleccion",
+   "select",
+   "boton",
+   "elegir",
+   "kenney"
+  ],
+  "original": "select_005.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "seleccion-006.ogg",
+  "etiquetas": [
+   "seleccion",
+   "select",
+   "boton",
+   "elegir",
+   "kenney"
+  ],
+  "original": "select_006.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "seleccion-007.ogg",
+  "etiquetas": [
+   "seleccion",
+   "select",
+   "boton",
+   "elegir",
+   "kenney"
+  ],
+  "original": "select_007.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "seleccion-008.ogg",
+  "etiquetas": [
+   "seleccion",
+   "select",
+   "boton",
+   "elegir",
+   "kenney"
+  ],
+  "original": "select_008.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "interruptor-001.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch_001.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "interruptor-002.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch_002.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "interruptor-003.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch_003.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "interruptor-004.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch_004.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "interruptor-005.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch_005.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "interruptor-006.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch_006.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "interruptor-007.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch_007.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "tic-001.ogg",
+  "etiquetas": [
+   "tic",
+   "tick",
+   "reloj",
+   "conteo",
+   "kenney"
+  ],
+  "original": "tick_001.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "tic-002.ogg",
+  "etiquetas": [
+   "tic",
+   "tick",
+   "reloj",
+   "conteo",
+   "kenney"
+  ],
+  "original": "tick_002.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "tic-004.ogg",
+  "etiquetas": [
+   "tic",
+   "tick",
+   "reloj",
+   "conteo",
+   "kenney"
+  ],
+  "original": "tick_004.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "alternar-001.ogg",
+  "etiquetas": [
+   "alternar",
+   "toggle",
+   "kenney"
+  ],
+  "original": "toggle_001.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "alternar-002.ogg",
+  "etiquetas": [
+   "alternar",
+   "toggle",
+   "kenney"
+  ],
+  "original": "toggle_002.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "alternar-003.ogg",
+  "etiquetas": [
+   "alternar",
+   "toggle",
+   "kenney"
+  ],
+  "original": "toggle_003.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "alternar-004.ogg",
+  "etiquetas": [
+   "alternar",
+   "toggle",
+   "kenney"
+  ],
+  "original": "toggle_004.ogg",
+  "paquete": "kenney_interface-sounds"
+ },
+ {
+  "archivo": "clic-01.ogg",
+  "etiquetas": [
+   "clic",
+   "click",
+   "boton",
+   "toque",
+   "kenney"
+  ],
+  "original": "click1.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "clic-02.ogg",
+  "etiquetas": [
+   "clic",
+   "click",
+   "boton",
+   "toque",
+   "kenney"
+  ],
+  "original": "click2.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "clic-03.ogg",
+  "etiquetas": [
+   "clic",
+   "click",
+   "boton",
+   "toque",
+   "kenney"
+  ],
+  "original": "click3.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "clic-04.ogg",
+  "etiquetas": [
+   "clic",
+   "click",
+   "boton",
+   "toque",
+   "kenney"
+  ],
+  "original": "click4.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "clic-05.ogg",
+  "etiquetas": [
+   "clic",
+   "click",
+   "boton",
+   "toque",
+   "kenney"
+  ],
+  "original": "click5.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "clic-raton-01.ogg",
+  "etiquetas": [
+   "clic-raton",
+   "mouseclick",
+   "kenney"
+  ],
+  "original": "mouseclick1.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "soltar-raton-01.ogg",
+  "etiquetas": [
+   "soltar-raton",
+   "mouserelease",
+   "kenney"
+  ],
+  "original": "mouserelease1.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "pasar-01.ogg",
+  "etiquetas": [
+   "pasar",
+   "rollover",
+   "kenney"
+  ],
+  "original": "rollover1.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "pasar-02.ogg",
+  "etiquetas": [
+   "pasar",
+   "rollover",
+   "kenney"
+  ],
+  "original": "rollover2.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "pasar-03.ogg",
+  "etiquetas": [
+   "pasar",
+   "rollover",
+   "kenney"
+  ],
+  "original": "rollover3.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "pasar-04.ogg",
+  "etiquetas": [
+   "pasar",
+   "rollover",
+   "kenney"
+  ],
+  "original": "rollover4.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "pasar-05.ogg",
+  "etiquetas": [
+   "pasar",
+   "rollover",
+   "kenney"
+  ],
+  "original": "rollover5.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "pasar-06.ogg",
+  "etiquetas": [
+   "pasar",
+   "rollover",
+   "kenney"
+  ],
+  "original": "rollover6.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "interruptor-01.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch1.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "interruptor-10.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch10.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "interruptor-11.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch11.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "interruptor-12.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch12.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "interruptor-13.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch13.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "interruptor-14.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch14.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "interruptor-15.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch15.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "interruptor-16.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch16.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "interruptor-17.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch17.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "interruptor-18.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch18.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "interruptor-19.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch19.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "interruptor-02.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch2.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "interruptor-20.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch20.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "interruptor-21.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch21.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "interruptor-22.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch22.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "interruptor-23.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch23.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "interruptor-24.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch24.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "interruptor-25.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch25.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "interruptor-26.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch26.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "interruptor-27.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch27.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "interruptor-28.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch28.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "interruptor-29.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch29.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "interruptor-03.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch3.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "interruptor-30.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch30.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "interruptor-31.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch31.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "interruptor-32.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch32.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "interruptor-33.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch33.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "interruptor-34.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch34.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "interruptor-35.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch35.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "interruptor-36.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch36.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "interruptor-37.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch37.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "interruptor-38.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch38.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "interruptor-04.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch4.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "interruptor-05.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch5.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "interruptor-06.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch6.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "interruptor-07.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch7.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "interruptor-08.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch8.ogg",
+  "paquete": "kenney_ui-audio"
+ },
+ {
+  "archivo": "interruptor-09.ogg",
+  "etiquetas": [
+   "interruptor",
+   "switch",
+   "boton",
+   "kenney"
+  ],
+  "original": "switch9.ogg",
+  "paquete": "kenney_ui-audio"
+ }
+]

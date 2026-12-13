@@ -1,0 +1,54 @@
+{
+ "titulo": "Napoleón contra los conejos",
+ "slug": "napoleon-y-los-conejos",
+ "estilo": "ilustrado",
+ "plataformas": ["tiktok", "reels", "shorts"],
+ "formato": "1080x1920",
+ "duracion_objetivo_s": 28,
+ "voz": { "estilo": "narrador divertido", "genero": "masculino", "velocidad": "+6%" },
+ "escenas": [
+  { "n": 1, "plantilla": "ilustrada",
+    "narracion": "En mil ochocientos siete, Napoleón acababa de ganar una guerra y quiso celebrarlo con una gran cacería.",
+    "ilustracion": { "escenario": "campo", "hora": "atardecer", "camara": "acercar",
+      "personajes": [
+        { "vestuario": "general", "accion": "celebrar", "x": 50, "fila": "medio" },
+        { "vestuario": "soldado", "accion": "quieto", "x": 22, "fila": "fondo", "enMano": "lanza" },
+        { "vestuario": "soldado", "accion": "quieto", "x": 78, "fila": "fondo", "enMano": "lanza", "lado": "izq" } ],
+      "objetos": [ { "tipo": "bandera", "x": 88, "fila": "fondo" } ] } },
+  { "n": 2, "plantilla": "ilustrada",
+    "narracion": "Sus hombres juntaron cientos de conejos para que el emperador los cazara.",
+    "ilustracion": { "escenario": "campo", "hora": "dia", "camara": "paneo_der",
+      "personajes": [ { "vestuario": "soldado", "accion": "caminar", "x": 8, "hastaX": 40, "fila": "medio", "enMano": "pergamino" } ],
+      "animales": [
+        { "tipo": "conejo", "x": 30, "fila": "frente", "accion": "quieto" },
+        { "tipo": "conejo", "x": 52, "fila": "frente", "accion": "saltar" },
+        { "tipo": "conejo", "x": 74, "fila": "frente", "accion": "quieto", "lado": "izq" },
+        { "tipo": "conejo", "x": 64, "fila": "medio", "accion": "comer" } ],
+      "objetos": [ { "tipo": "cartel", "x": 78, "fila": "fondo", "texto": "CACERÍA" } ] } },
+  { "n": 3, "plantilla": "ilustrada",
+    "narracion": "Pero al abrir las jaulas, los conejos no huyeron.",
+    "ilustracion": { "escenario": "campo", "hora": "dia", "camara": "acercar",
+      "personajes": [ { "vestuario": "general", "accion": "pensar", "x": 28, "fila": "medio", "reaccion": "?", "reaccionEn": 0.4, "lado": "der" } ],
+      "animales": [
+        { "tipo": "conejo", "x": 62, "fila": "medio", "accion": "quieto", "lado": "izq" },
+        { "tipo": "conejo", "x": 78, "fila": "medio", "accion": "quieto", "lado": "izq" },
+        { "tipo": "conejo", "x": 70, "fila": "frente", "accion": "quieto", "lado": "izq", "reaccion": "!", "reaccionEn": 0.75 } ] } },
+  { "n": 4, "plantilla": "ilustrada",
+    "narracion": "¡Corrieron directo hacia él! Y el gran emperador terminó huyendo a su carruaje.",
+    "ilustracion": { "escenario": "campo", "hora": "dia", "camara": "temblor",
+      "personajes": [ { "vestuario": "general", "accion": "correr", "x": 30, "hastaX": 62, "fila": "medio", "reaccion": "sudor", "reaccionEn": 0.1, "dialogo": "¡Retirada!" } ],
+      "animales": [
+        { "tipo": "conejo", "x": -5, "hastaX": 35, "fila": "frente", "accion": "correr" },
+        { "tipo": "conejo", "x": -18, "hastaX": 25, "fila": "frente", "accion": "correr" },
+        { "tipo": "conejo", "x": 2, "hastaX": 46, "fila": "medio", "accion": "correr" } ],
+      "objetos": [ { "tipo": "carruaje", "x": 84, "fila": "medio" } ] } },
+  { "n": 5, "plantilla": "ilustrada",
+    "narracion": "Derrotado por conejos. Sígueme para más historias absurdas.",
+    "ilustracion": { "escenario": "bosque", "hora": "noche", "camara": "alejar",
+      "personajes": [
+        { "vestuario": "general", "accion": "brazos_cruzados", "x": 24, "fila": "medio", "reaccion": "enojo", "reaccionEn": 0.2 },
+        { "vestuario": "soldado", "accion": "sentado", "x": 76, "fila": "medio", "lado": "izq", "dialogo": "¿Conejos?" } ],
+      "animales": [ { "tipo": "conejo", "x": 50, "fila": "frente", "accion": "comer", "lado": "der" } ],
+      "objetos": [ { "tipo": "fogata", "x": 50, "fila": "medio" }, { "tipo": "carpa", "x": 95, "fila": "fondo" } ] } }
+ ]
+}

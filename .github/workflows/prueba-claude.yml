@@ -1,0 +1,23 @@
+# Prueba: Claude Code trabajando en la nube con la suscripcion del usuario.
+name: Prueba de Claude en la nube
+
+on:
+  workflow_dispatch:
+
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Instalar Claude Code
+        run: npm install -g @anthropic-ai/claude-code && claude --version
+      - name: Preguntar a Claude
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+        run: |
+          claude -p "Lee README.md y responde en una sola linea, en español: 'Claude en la nube listo' seguido de cuantas carpetas describe la tabla." \
+            --max-turns 3 --allowedTools Read

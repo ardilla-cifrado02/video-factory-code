@@ -1,0 +1,26 @@
+# Prepara Whisper (faster-whisper en CPU) con cache del paquete y del modelo.
+name: Preparar Whisper
+description: Python 3.12 + faster-whisper + modelo en cache
+inputs:
+  modelo:
+    description: Modelo de Whisper (base, small, medium)
+    default: small
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v6
+      with:
+        python-version: "3.12"
+        cache: pip
+        cache-dependency-path: pipeline/requirements.txt
+    - name: Modelo de Whisper en cache
+      uses: actions/cache@v5
+      with:
+        path: ~/.cache/huggingface
+        key: whisper-${{ inputs.modelo }}-v1
+    - name: Instalar ffmpeg
+      shell: bash
+      run: command -v ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq --no-install-recommends ffmpeg > /dev/null)
+    - name: Instalar faster-whisper
+      shell: bash
+      run: pip install -q -r pipeline/requirements.txt

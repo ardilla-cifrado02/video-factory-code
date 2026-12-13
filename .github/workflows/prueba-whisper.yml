@@ -1,0 +1,17 @@
+# Prueba: transcribe una muestra en espanol y mide cuanto tarda Whisper en la nube.
+name: Prueba de Whisper
+
+on:
+  workflow_dispatch:
+
+jobs:
+  prueba:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: ./.github/actions/whisper
+      - name: Transcribir la muestra
+        run: |
+          python pipeline/transcribir.py pipeline/pruebas/muestra.mp3 resultado.json
+          jq '{texto, segundos, tiempo_proceso_s, primeras_palabras: .palabras[0:6]}' resultado.json
